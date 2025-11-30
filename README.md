@@ -1,0 +1,2 @@
+# bashell
+Agentic Bash EL
